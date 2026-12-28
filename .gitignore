@@ -1,0 +1,36 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# AWS credentials
+.aws/
+*aws_access_key*
+*aws_secret_access_key*
+
+# Secret files
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials
+
+# Java / Gradle
+.gradle/
+**/build/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
