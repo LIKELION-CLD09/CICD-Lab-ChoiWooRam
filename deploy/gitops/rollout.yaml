@@ -1,3 +1,5 @@
+# 오탈자 수정
+
 apiVersion: argoproj.io/v1alpha1
 kind: Rollout
 metadata:
@@ -16,7 +18,7 @@ spec:
     spec:
       containers:
         - name: my-app
-          image: ghcr.io/<xxxvxxx11>/my-app:sha-5b33a8b
+          image: ghcr.io/xxxvxxx11/my-app:sha-5b33a8b
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080
