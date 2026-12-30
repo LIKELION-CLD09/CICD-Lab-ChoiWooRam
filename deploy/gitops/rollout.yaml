@@ -16,6 +16,8 @@ spec:
       labels:
         app: my-app-gitops
     spec:
+      imagePullSecrets:
+        - name: ghcr-secret  
       containers:
         - name: my-app
           image: ghcr.io/xxxvxxx11/my-app:sha-5b33a8b
